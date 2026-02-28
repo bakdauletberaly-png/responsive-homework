@@ -1,0 +1,34 @@
+/* Mobile (default) */
+div {
+    width: 100%;
+    margin: 10px 0;
+}
+
+img {
+    width: 100%;
+    height: auto;
+}
+
+/* Tablet view */
+@media all and (min-width: 772px) {
+    div {
+        display: inline-block;
+        width: 45%;
+        vertical-align: top;
+        margin: 10px 2.5%;
+    }
+
+    img {
+        max-height: 30vh;
+        width: auto;
+        max-width: 100%;
+    }
+}
+
+/* Wide screen view */
+@media all and (min-width: 998px) {
+    div {
+        width: 30%;
+        margin: 10px 1.5%;
+    }
+}
